@@ -1,6 +1,6 @@
 import { defineHandler } from "nitro";
 
-export default defineHandler(async (event) => {
+export default defineHandler(async (_event) => {
   return [
     { id: 1, username: "user1" },
     { id: 2, username: "user2" },
